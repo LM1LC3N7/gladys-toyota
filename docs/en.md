@@ -123,6 +123,6 @@ refresh tokens and the user id in its `/data` folder (with a hash of the
 e-mail, never the password), and reads the cars from
 `ctpa-oneapi.tceu-ctp-prd.toyotaconnectedeurope.io`. The logs show only the
 last four characters of a VIN, never the position. The parked position is
-only read when you turn the option on. Toyota, Lexus and MyToyota are
-trademarks of their owners; this integration is not affiliated with Toyota
-or Lexus.
+only read when you turn the option on.
+
+Toyota, Lexus, MyToyota and Lexus Link, and their logos, are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Toyota or Lexus.

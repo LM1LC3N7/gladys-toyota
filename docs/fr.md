@@ -134,6 +134,6 @@ l'identifiant utilisateur dans son dossier `/data` (avec une empreinte de
 l'e-mail, jamais le mot de passe), et lit les voitures sur
 `ctpa-oneapi.tceu-ctp-prd.toyotaconnectedeurope.io`. Les journaux ne montrent
 que les quatre derniers caractères d'un VIN, jamais la position. La position
-de stationnement n'est lue que si vous activez l'option. Toyota, Lexus et
-MyToyota sont des marques de leurs propriétaires ; cette intégration est sans
-lien avec Toyota ni Lexus.
+de stationnement n'est lue que si vous activez l'option.
+
+Toyota, Lexus, MyToyota et Lexus Link, ainsi que leurs logos, sont des marques de leurs titulaires. Cette intégration est non officielle, sans lien avec Toyota ni Lexus, et non approuvée par eux.

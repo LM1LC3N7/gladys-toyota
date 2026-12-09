@@ -175,3 +175,4 @@ true`); distance from home with `location: true` and `getHouses()`;
   `publishStates` once per trip with `created_at` = its end, so two trips of
   the same length are two points of history; `trip_ended` never fires for
   the first trip read (after a start) nor for an older one.
+- Official logo (rule of Louis 2026-12-05): permitted for Toyota. Logo = inline SVG of the header of https://www.toyota-europe.com (unmodified; top-right corner so the title stays visible; no Lexus logo). https://www.toyota-europe.com/legalandcompliance has no brand rule and names no trademark owner ("© Toyota"), so the notice says "their respective owners".

@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Cover: the official logo of Toyota (with its trademark notice for Toyota and Lexus)
+
 ## [0.1.2] - 2026-12-04
 
 ### Security

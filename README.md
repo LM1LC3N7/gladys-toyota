@@ -114,5 +114,6 @@ the multi-arch image to GHCR and publishes the GitHub Release. The
 
 ## License
 
-Apache-2.0. Toyota, Lexus, MyToyota and Lexus Link are trademarks of their
-owners; this project is not affiliated with Toyota or Lexus.
+Apache-2.0.
+
+Toyota, Lexus, MyToyota and Lexus Link, and their logos, are trademarks of their respective owners. This integration is unofficial and is not affiliated with, endorsed or sponsored by Toyota or Lexus.
