@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-09
+
 ### Changed
 
 - Cover: the official logo of Toyota (with its trademark notice for Toyota and Lexus)
@@ -49,6 +51,7 @@ the notes of the version's GitHub Release.
 - "Test the connection" button with a summary of the cars, cloud badges
   marked unreachable when MyToyota is, feature names in French or English.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-toyota/compare/v0.1.2...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-toyota/compare/v0.1.3...HEAD
+[0.1.3]: https://github.com/LM1LC3N7/gladys-toyota/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-toyota/compare/v0.1.1...v0.1.2
 [0.1.1]: https://github.com/LM1LC3N7/gladys-toyota/releases/tag/v0.1.1
