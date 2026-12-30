@@ -3,6 +3,8 @@
 // summary), in English and French, and the formatting of dates and numbers.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from './dateFormatter.js';
+
 const plural = (n, one, many) => `${n} ${n === 1 ? one : many}`;
 
 /** The text of `texts` in `language`, English otherwise. */
@@ -12,7 +14,7 @@ const LOCALES = { en: 'en-GB', fr: 'fr-FR' };
 
 /** A date and time in the time zone of the container (TZ), "16/10/2026 14:05". */
 export function formatDate(ms, language) {
-  return new Intl.DateTimeFormat(LOCALES[language] ?? LOCALES.en, {
+  return dateFormatter(LOCALES[language] ?? LOCALES.en, {
     dateStyle: 'short',
     timeStyle: 'short',
   }).format(new Date(ms));
